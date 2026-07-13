@@ -9,6 +9,7 @@ Each folder is one topic, written after we actually hit the problem on the bench
 | [esp32-production-security](esp32-production-security/) | The release checklist: backup, Secure Boot v2, flash encryption, debug lock, verification |
 | [ceramic-cap-dc-bias](ceramic-cap-dc-bias/) | Why a "10 µF" MLCC is 3 µF at 20 V, and how to choose parts |
 | [usb-c-pd-sink-checklist](usb-c-pd-sink-checklist/) | Replacing a barrel jack with a TPS25730 USB-C PD sink: config, caps, protection, layout |
+| [klipper-macro-gotchas](klipper-macro-gotchas/) | Why `MODE_3DPRINT` never runs, and why `SET_KINEMATIC_POSITION Z=0` homes X and Y too |
 
 ## How these notes are written
 - **Facts are cited.** Every number comes from a datasheet or a measurement. Anything estimated is marked as an estimate.
