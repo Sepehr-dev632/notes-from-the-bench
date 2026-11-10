@@ -11,6 +11,7 @@ Each folder is one topic, written after we actually hit the problem on the bench
 | [usb-c-pd-sink-checklist](usb-c-pd-sink-checklist/) | Replacing a barrel jack with a TPS25730 USB-C PD sink: config, caps, protection, layout |
 | [klipper-macro-gotchas](klipper-macro-gotchas/) | Why `MODE_3DPRINT` never runs, and why `SET_KINEMATIC_POSITION Z=0` homes X and Y too |
 | [esp-sr-wakeword-model-overwrite](esp-sr-wakeword-model-overwrite/) | Every Arduino upload flashes the stock ESP-SR model pack over your custom wake word |
+| [solidworks-python-com](solidworks-python-com/) | Scripting a running SOLIDWORKS with pywin32: metres, VARIANTs, active docs, failing cuts and undo |
 
 ## How these notes are written
 - **Facts are cited.** Every number comes from a datasheet or a measurement. Anything estimated is marked as an estimate.
