@@ -14,6 +14,7 @@ Each folder is one topic, written after we actually hit the problem on the bench
 | [solidworks-python-com](solidworks-python-com/) | Scripting a running SOLIDWORKS with pywin32: metres, VARIANTs, active docs, failing cuts and undo |
 | [tas5805m-class-d-layout](tas5805m-class-d-layout/) | PVDD caps at the pins, inductor vs switching frequency, PowerPAD vias, EMC footprints on 2 layers |
 | [ws2813-led-ring-current](ws2813-led-ring-current/) | Measured: 67 mA per LED at full white, gamma vs current, what real UI colours cost |
+| [bq40z50-3s-gauge-layout](bq40z50-3s-gauge-layout/) | Kelvin traces off the shunt, one-point VSS ground, and the copper-pour trap |
 
 ## How these notes are written
 - **Facts are cited.** Every number comes from a datasheet or a measurement. Anything estimated is marked as an estimate.
