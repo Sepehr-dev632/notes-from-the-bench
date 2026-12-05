@@ -15,6 +15,7 @@ Each folder is one topic, written after we actually hit the problem on the bench
 | [tas5805m-class-d-layout](tas5805m-class-d-layout/) | PVDD caps at the pins, inductor vs switching frequency, PowerPAD vias, EMC footprints on 2 layers |
 | [ws2813-led-ring-current](ws2813-led-ring-current/) | Measured: 67 mA per LED at full white, gamma vs current, what real UI colours cost |
 | [bq40z50-3s-gauge-layout](bq40z50-3s-gauge-layout/) | Kelvin traces off the shunt, one-point VSS ground, and the copper-pour trap |
+| [eu-common-charger-usb-c](eu-common-charger-usb-c/) | Why a battery speaker needs USB-C + PD in the EU, what is optional, and the 2028 adapter cliff |
 
 ## How these notes are written
 - **Facts are cited.** Every number comes from a datasheet or a measurement. Anything estimated is marked as an estimate.
