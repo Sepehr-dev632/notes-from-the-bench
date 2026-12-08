@@ -1,0 +1,22 @@
+# Notes from the bench
+
+Practical notes from building real hardware: ESP32 firmware, PCB design, power electronics and tooling.
+Each folder is one topic, written after we actually hit the problem on the bench, with the fix and the sources.
+
+| Topic | What you'll find |
+|---|---|
+| [esp32-s3-serial-port-gotchas](esp32-s3-serial-port-gotchas/) | Which USB port carries `Serial`, the silent-port-after-reset fix, DTR/RTS traps |
+| [esp32-production-security](esp32-production-security/) | The release checklist: backup, Secure Boot v2, flash encryption, debug lock, verification |
+| [ceramic-cap-dc-bias](ceramic-cap-dc-bias/) | Why a "10 µF" MLCC is 3 µF at 20 V, and how to choose parts |
+| [usb-c-pd-sink-checklist](usb-c-pd-sink-checklist/) | Replacing a barrel jack with a TPS25730 USB-C PD sink: config, caps, protection, layout |
+
+## How these notes are written
+- **Facts are cited.** Every number comes from a datasheet or a measurement. Anything estimated is marked as an estimate.
+- **Shared knowledge only.** Product-specific or confidential details are left out.
+- **Corrections welcome.** Please open an Issue or a Discussion.
+
+## License
+- **Text:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Code snippets:** [MIT](LICENSE).
+
+Also on YouTube and GitHub as **Still Solder** ([@stillsolder](https://github.com/stillsolder)): tiny machines, real engineering.
