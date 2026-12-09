@@ -18,6 +18,7 @@ Each folder is one topic, written after we actually hit the problem on the bench
 | [eu-common-charger-usb-c](eu-common-charger-usb-c/) | Why a battery speaker needs USB-C + PD in the EU, what is optional, and the 2028 adapter cliff |
 | [li-ion-over-discharge-deep-sleep](li-ion-over-discharge-deep-sleep/) | How a "safe" deep-sleep cut-off over-discharged a cell, the strap-latch recovery, and the watchdog we wrongly parked |
 | [easyeda-pro-scripting](easyeda-pro-scripting/) | Running JS in EasyEDA Pro from the CLI: undo groups, pours, FreeRouting loop, and the footprint trap that breaks saving |
+| [b2b-header-180-rotation](b2b-header-180-rotation/) | The n ↔ 2N+1−n rule: a 2×N header pinout where a reversed plug can't short the supply |
 
 ## How these notes are written
 - **Facts are cited.** Every number comes from a datasheet or a measurement. Anything estimated is marked as an estimate.
