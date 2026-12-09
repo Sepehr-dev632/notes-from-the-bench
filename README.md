@@ -17,6 +17,7 @@ Each folder is one topic, written after we actually hit the problem on the bench
 | [bq40z50-3s-gauge-layout](bq40z50-3s-gauge-layout/) | Kelvin traces off the shunt, one-point VSS ground, and the copper-pour trap |
 | [eu-common-charger-usb-c](eu-common-charger-usb-c/) | Why a battery speaker needs USB-C + PD in the EU, what is optional, and the 2028 adapter cliff |
 | [li-ion-over-discharge-deep-sleep](li-ion-over-discharge-deep-sleep/) | How a "safe" deep-sleep cut-off over-discharged a cell, the strap-latch recovery, and the watchdog we wrongly parked |
+| [easyeda-pro-scripting](easyeda-pro-scripting/) | Running JS in EasyEDA Pro from the CLI: undo groups, pours, FreeRouting loop, and the footprint trap that breaks saving |
 
 ## How these notes are written
 - **Facts are cited.** Every number comes from a datasheet or a measurement. Anything estimated is marked as an estimate.
