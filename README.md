@@ -30,4 +30,6 @@ Each folder is one topic, written after we actually hit the problem on the bench
 - **Text:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **Code snippets:** [MIT](LICENSE).
 
+Author: Sepehr Ramezani · [LinkedIn](https://www.linkedin.com/in/sepehr-ramezanidev632) · [Hackaday.io](https://hackaday.io/Sepehr-dev632)
+
 Also on YouTube and GitHub as **Still Solder** ([@stillsolder](https://github.com/stillsolder)): tiny machines, real engineering.
