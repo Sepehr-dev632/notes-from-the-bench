@@ -30,6 +30,10 @@ Each folder is one topic, written after we actually hit the problem on the bench
 - **Shared knowledge only.** Product-specific or confidential details are left out.
 - **Corrections welcome.** Please open an Issue or a Discussion.
 
+## Related
+- [bench-skills](https://github.com/Sepehr-dev632/bench-skills): scripts from these notes, packaged as skills for coding agents.
+- [pcb-agent-playbook](https://github.com/Sepehr-dev632/pcb-agent-playbook): rules and scoring for agents that edit PCBs.
+
 ## License
 - **Text:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **Code snippets:** [MIT](LICENSE).

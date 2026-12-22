@@ -128,6 +128,7 @@ python replay_with_klipper.py ~/klipper --fuzz 100000
 - Jinja `float` filter and its default: <https://jinja.palletsprojects.com/en/stable/templates/#jinja-filters.float>
 - RS-274 order of execution within a line (LinuxCNC manual): <https://linuxcnc.org/docs/html/gcode/overview.html>, section "G-code Order of Execution"
 - pcb2gcode: <https://github.com/pcb2gcode/pcb2gcode>
+- The same scripts as an agent skill: [klipper-cnc-gcode](https://github.com/Sepehr-dev632/bench-skills/tree/main/klipper-cnc-gcode)
 - Related note: [klipper-macro-gotchas](../klipper-macro-gotchas/), where the same parser rule hides macros
 
 *Found after a ruined test board, September 2026; replayed and tool written December 2026.*
