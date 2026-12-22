@@ -98,6 +98,6 @@ python hotplug.py --vsrc 9 --limit 19 --bias 0:1,5:0.52,10:0.24,15:0.15,20:0.11,
 
 - Murata data sheet, 10 µF 25 V X5R 0805, DC-bias chart: <https://datasheet.octopart.com/GRM21BR61E106KA73L-Murata-datasheet-10030887.pdf>
 - Texas Instruments SLUAAL8, on input spikes from adapter hot-plug, RC snubber and TVS: <https://www.ti.com/lit/pdf/sluaal8>
-- [Ceramic capacitors lose most of their value under DC voltage](../ceramic-cap-dc-bias/), our note on the DC-bias effect. Its table is only indicative; the part used here loses more.
+- [Ceramic capacitors lose most of their value under DC voltage](../ceramic-cap-dc-bias/), our note on the DC-bias effect. It uses the same curve.
 
 *Found while designing a 20 V input, December 2026. We will add a measurement when we have one.*

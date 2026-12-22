@@ -38,7 +38,7 @@ USB-C receptacle ─ TVS ─ fuse ─ [VBUS_IN] TPS25730D [PPHV] ─ load (e.g. 
 **Common mistake 1:** leaving PPHV with no capacitor of its own. Add 2 × 10 µF + 100 nF right at the pins.
 **Common mistake 2:** adding a "safe" 47 µF on top of the charger's input caps. That can push the total past 100 µF.
 
-**DC bias:** a 10 µF 0805 rated 25 V keeps only about 25–40 % of its value at 20 V. Size the caps for the *effective* value, and buy them by voltage rating, not by value alone. ([See the DC-bias note.](../ceramic-cap-dc-bias/README.md))
+**DC bias:** a 10 µF 0805 rated 25 V can keep as little as about 11 % of its value at 20 V. Size the caps for the *effective* value, and buy them by voltage rating, not by value alone. ([See the DC-bias note.](../ceramic-cap-dc-bias/README.md))
 
 ## Protection
 
