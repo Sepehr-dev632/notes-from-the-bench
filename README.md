@@ -10,6 +10,7 @@ Each folder is one topic, written after we actually hit the problem on the bench
 | [ceramic-cap-dc-bias](ceramic-cap-dc-bias/) | Why a "10 µF" MLCC is 3 µF at 20 V, and how to choose parts |
 | [usb-c-pd-sink-checklist](usb-c-pd-sink-checklist/) | Replacing a barrel jack with a TPS25730 USB-C PD sink: config, caps, protection, layout |
 | [klipper-macro-gotchas](klipper-macro-gotchas/) | Why `MODE_3DPRINT` never runs, and why `SET_KINEMATIC_POSITION Z=0` homes X and Y too |
+| [parallel-ai-agents-on-hardware](parallel-ai-agents-on-hardware/) | Several AI agents and one human on one PCB: invented clock times, a lock that was not a lock, "fixed" but never written. With two tested scripts |
 | [klipper-silently-skips-cam-gcode](klipper-silently-skips-cam-gcode/) | FlatCAM output on Klipper: 0 of 429 moves run and the job is "complete". Checker, converter and replay through the real parser |
 | [esp-sr-wakeword-model-overwrite](esp-sr-wakeword-model-overwrite/) | Every Arduino upload flashes the stock ESP-SR model pack over your custom wake word |
 | [solidworks-python-com](solidworks-python-com/) | Scripting a running SOLIDWORKS with pywin32: metres, VARIANTs, active docs, failing cuts and undo |
