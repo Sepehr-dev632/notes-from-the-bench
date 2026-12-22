@@ -4,7 +4,7 @@
 
 ## Context
 
-A small daughter board (USB-C receptacle and audio jack) plugs onto a main board through a 2×7, 1.27 mm SMD header. The header has no key, and in a tight enclosure it can go in the wrong way round during assembly or repair.
+Example: a small daughter board (USB-C receptacle and audio jack) plugs onto a main board through a 2×7, 1.27 mm SMD header. The header has no key, and in a tight enclosure it can go in the wrong way round during assembly or repair.
 
 ## The mapping
 
@@ -52,4 +52,4 @@ A 180° rotation maps column c → 8−c and swaps the rows:
 - KiCad Library Conventions (connector footprint pin numbering): <https://klc.kicad.org/>
 - Your header's own datasheet: per-contact current rating and the mating part's pin-1 position. Check the exact part you buy.
 
-*Found while splitting a USB-C/audio input module off a portable speaker's main board, December 2026.*
+*Found while splitting a connector module off a main board, December 2026.*

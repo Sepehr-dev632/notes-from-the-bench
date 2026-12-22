@@ -7,7 +7,7 @@
 
 ## Context
 
-A battery-powered ESP32-S3 voice device (Li-ion pack, on-board fuel gauge and charger). The firmware had run 73 h without a reboot when the pack ran down.
+A battery-powered ESP32-S3 prototype (Li-ion pack, on-board fuel gauge and charger). The firmware had run 73 h without a reboot when the pack ran down.
 
 ## What happened (from the on-board log)
 
@@ -60,7 +60,7 @@ Serial.printf("WDT_INIT err=%d\n", (int)e);
 
 esp_task_wdt_add(NULL);          // subscribe loopTask (call at the end of setup)
 // in loop():           esp_task_wdt_reset();
-// in the audio task:   esp_task_wdt_add(NULL) once, esp_task_wdt_reset() every cycle
+// in the worker task:   esp_task_wdt_add(NULL) once, esp_task_wdt_reset() every cycle
 ArduinoOTA.onProgress([](unsigned, unsigned) { esp_task_wdt_reset(); });  // OTA blocks loop()
 ```
 

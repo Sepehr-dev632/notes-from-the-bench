@@ -1,6 +1,6 @@
 # DC drop and hot spots from an EasyEDA Pro board with KiPI
 
-We ran [KiPI](https://github.com/drewsum/KiPI) (open source, GPL-3.0, by Drew Maatman) on a 4-layer battery-powered audio board drawn in EasyEDA Pro. KiPI meshes the copper, then solves DC drop, current density and the copper heating for each power rail. It found three real problems that our own layout scoring and DRC had passed.
+We ran [KiPI](https://github.com/drewsum/KiPI) (open source, GPL-3.0, by Drew Maatman) on a 4-layer battery-powered board drawn in EasyEDA Pro. KiPI meshes the copper, then solves DC drop, current density and the copper heating for each power rail. It found three real problems that our own layout scoring and DRC had passed.
 
 > **Corrected on 22 December 2026.** The first version of this note gave 480 A/mm² and +16 °C for the worst neck, and "pass". The exported board carried the wrong layer stack-up. With the real one it is about 970 A/mm² and +26 °C, over our 20 °C limit. See [Check the stack-up first](#check-the-stack-up-first). All numbers here are computed; nothing is measured on hardware yet.
 
@@ -24,7 +24,7 @@ This one cost us a wrong verdict. EasyEDA Pro keeps a *physical* stack-up that i
 
 We noticed only the inner copper thickness (17.5 µm in reality) and compensated by doubling the inner resistivity. That is right for the voltage drop and wrong for everything else:
 
-| Same board, same loads, 35 °C ambient | Battery-to-amplifier drop | Peak density, inner layer | Peak rise, inner layer (limit 20 °C) |
+| Same board, same loads, 35 °C ambient | Battery-to-main-load drop | Peak density, inner layer | Peak rise, inner layer (limit 20 °C) |
 |---|---|---|---|
 | Exported stack-up, inner resistivity × 2 | 318 mV | 483 A/mm² | 15.9 °C, pass |
 | Dielectrics as ordered, still 35 µm and resistivity × 2 | 317 mV | 483 A/mm² | 22.4 °C, **fail** |
@@ -54,7 +54,7 @@ Fix it in EasyEDA Pro (physical stack-up settings) before the export. In a scrip
 | A charger ground return carrying about 3 A through a single 0.2 mm via | DRC checks via size, not the current through it. |
 | Vias near the battery wire landing carrying 1 to 1.5 A each | Same reason: nothing ties a via to its current. |
 
-The rails still passed on voltage: 3.0 % from the battery to the amplifier, and 4.3 % at the worst pin of the USB input, against a 5 % limit. The heat in the neck did not pass.
+The rails still passed on voltage: 3.0 % from the battery to the main load, and 4.3 % at the worst pin of the USB input, against a 5 % limit. The heat in the neck did not pass.
 
 **Lesson:** any change that moves copper on a power layer needs a fresh drop and density check. A layout score can go up while the power path gets worse.
 

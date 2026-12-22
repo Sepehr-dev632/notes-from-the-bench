@@ -69,4 +69,4 @@ On boards with the classic two-transistor auto-reset circuit, DTR and RTS drive 
 - ESP-IDF, USB-Serial-JTAG console: <https://docs.espressif.com/projects/esp-idf/en/latest/esp32s3/api-guides/usb-serial-jtag-console.html>
 - pyserial API: <https://pyserial.readthedocs.io/>
 
-*Found while debugging a voice-assistant prototype, August 2026.*
+*Found while debugging an ESP32-S3 prototype, August 2026.*

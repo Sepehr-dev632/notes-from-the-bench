@@ -4,7 +4,7 @@
 
 ## Context
 
-An ESP32-S3 voice device (Arduino-ESP32 3.3.x core, ESP-SR library, 16 MB flash, `esp_sr_16` partition scheme). We had rebuilt the model pack with ESP-IDF to use a non-default official WakeNet9 model. One day wake "stopped working": the firmware told the user to say one phrase, but the chip only reacted to the stock one.
+An ESP32-S3 prototype with a wake word (Arduino-ESP32 3.3.x core, ESP-SR library, 16 MB flash, `esp_sr_16` partition scheme). We had rebuilt the model pack with ESP-IDF to use a non-default official WakeNet9 model. One day wake "stopped working": the firmware told the user to say one phrase, but the chip only reacted to the stock one.
 
 ## Where the overwrite comes from
 
@@ -67,4 +67,4 @@ Serial.printf("WakeNet in use: %s\n", wn ? wn : "NONE");
 - Arduino-ESP32 `platform.txt` / `boards.txt`: <https://github.com/espressif/arduino-esp32>
 - esptool `write-flash` / `read-flash`: <https://docs.espressif.com/projects/esptool/en/latest/esp32s3/esptool/basic-commands.html>
 
-*Found while debugging a "dead" wake word on a voice-assistant prototype, August 2026.*
+*Found while debugging a "dead" wake word on a prototype, August 2026.*
