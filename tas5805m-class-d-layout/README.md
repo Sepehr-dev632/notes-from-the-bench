@@ -9,7 +9,7 @@ Everything below is from the datasheet (TI SLASEH5D, page numbers given) unless 
 
 ## Context
 
-The case here is a mono PBTL amp fed straight from a 3S Li-ion pack (PVDD 9–12.6 V), driving a 4–8 Ω speaker, on a 2-layer board. We picked Hybrid modulation at Fsw = 576 kHz with a 10 µH + 0.68 µF LC filter per output.
+The rules apply to this amplifier on a 2-layer board with an LC output filter. Where a rule needs numbers, the worked example is PVDD = 12.6 V, a 4 Ω load in PBTL and a 10 µH inductor.
 
 ## 1. Placement order (closest first)
 
@@ -22,7 +22,7 @@ The case here is a mono PBTL amp fed straight from a 3S Li-ion pack (PVDD 9–12
    - VR_DIG: 1 µF.
    - AVDD: 1 µF.
    - Nothing else may load AVDD or VR_DIG (p5).
-4. **Output inductors** right after the PBTL merge points, then the 0.68 µF filter caps, then the speaker connector.
+4. **Output inductors** right after the PBTL merge points, then the filter caps, then the speaker connector.
 5. **Bulk cap** (> 22 µF, low ESR/ESL) on the PVDD feed near the chip (§8.1.3, p78).
 6. **DC bias:** a 22 µF ceramic at 12.6 V keeps far less than its label. Size by effective value ([DC-bias note](../ceramic-cap-dc-bias/README.md)).
 
@@ -35,7 +35,7 @@ Table 8-2 (p78) gives the minimum L at **384 kHz**. For a higher Fsw, scale it: 
 | BD modulation | ≥ 10 µH | ≥ 6.7 µH | ≥ 5 µH |
 | Hybrid / 1SPW | ≥ 15 µH | ≥ 10 µH | ≥ 7.5 µH |
 
-- **Our choice:** 10 µH + 576 kHz meets every modulation mode at 12.6 V. Fsw is set in register 0x02 (p50).
+- **Example:** 10 µH at 576 kHz meets every modulation mode in the table at 12.6 V. Fsw is set in register 0x02 (p50).
 - **Ripple** (10 µH, 12.6 V, D = 0.5, *estimate* with the simple buck formula): 0.82 App at 384 kHz, 0.55 at 576 kHz, 0.41 at 768 kHz.
 - **Inductor peak** ≈ 2.8–3.0 A signal peak (4 Ω, full sine) + half the ripple, so about 3.3 A (*estimate*). Pick Isat with margin, and use a **shielded** part, as TI does (Tables 8-4/8-5).
 - **Ferrite-only filter:** TI specifies it only for BTL at 6/8 Ω, PVDD < 14 V, BD at 384 kHz with spread spectrum (p81). For PBTL at 4 Ω, keep the LC filter.
@@ -77,4 +77,4 @@ Table 8-2 (p78) gives the minimum L at **384 kHz**. For a higher Fsw, scale it: 
 - TI "AN-2162: Simple success with conducted EMI from DC-DC converters": <https://www.ti.com/lit/an/snva489c/snva489c.pdf>
 - TI class-D LC filter design (SLOA119): <https://www.ti.com/lit/an/sloa119b/sloa119b.pdf>
 
-*Written while laying out the amplifier block of a 3S battery-powered speaker, November 2026.*
+*Written while studying class-D layouts, November 2026.*

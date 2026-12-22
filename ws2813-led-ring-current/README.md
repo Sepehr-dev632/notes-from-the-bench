@@ -6,7 +6,7 @@
 
 - **LEDs:** 16 × WS2813B-V5 on a ring, fed by a boost converter (battery side → 5 V LED rail).
 - **Supply:** bench supply set to 4.7 V at the battery input, standing in for the cell.
-- **Meter:** the board's own fuel gauge (BQ27220) average-current reading. Error is about ±10 mA.
+- **Meter:** the average-current reading of a fuel gauge at the battery input. Error is about ±10 mA.
 - **Ring-only current:** total minus 71 mA. The 71 mA is the board with the LED rail enabled and all LEDs set to black.
 - **Firmware:** gamma 2.2 applied, plus a white-balance tint (FFB0F0) for the "real" colour cases.
 
@@ -32,7 +32,7 @@
 
 - **Gamma:** the curve follows gamma 2.2, not the slider. Dropping the cap from 100 % to 85 % saves about 38 %.
 
-## Results: what the product actually shows
+## Results: typical UI colours and animations
 
 | Case (brightness 85 %, white-balance tint) | Ring (mA) |
 |---|---|
@@ -44,16 +44,15 @@
 ## Design rules we took from it
 
 - **Rail sizing:** size the LED rail and its regulator for **full white at full brightness**. A firmware bug or a test mode will hit it.
-  - For our next 20-LED ring: 1.07 A × 20/16 ≈ **1.34 A** at the 4.7 V input, about 6.3 W. On the 5 V rail that is about 1.15–1.3 A (*estimate*, assuming 90–100 % boost efficiency).
+  - Example, a 20-LED ring: 1.07 A × 20/16 ≈ **1.34 A** at the 4.7 V input, about 6.3 W. On the 5 V rail that is about 1.15–1.3 A (*estimate*, assuming 90–100 % boost efficiency).
 - **Wiring:** use rail and ground copper for that current. The far end of a long ring drops voltage and shifts colour.
-- **Brightness cap:** cap brightness in firmware, and lower it further when the speaker is loud, so peak loads don't add up on a battery.
+- **Brightness cap:** cap brightness in firmware, and lower it further when other loads peak, so the peaks don't add up on a battery.
 - **Power gate:** add a load switch for the ring, because "black" still costs current.
 - **Measure, don't use the rule of thumb:** the usual "60 mA per LED at full white" was close here (67 mA at the input). But per-colour and real-UI numbers differ by 4–10×, and they decide battery life.
 
 ## References
 
 - Worldsemi WS2813B-V5 datasheet (manufacturer site): <http://www.world-semi.com/>
-- TI BQ27220 fuel gauge (current measurement): <https://www.ti.com/product/BQ27220>
 - Adafruit NeoPixel Überguide, powering section: <https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-neopixels>
 
-*Measured on the first PCB of a battery-powered voice device, November 2026.*
+*Measured on a prototype board, November 2026.*

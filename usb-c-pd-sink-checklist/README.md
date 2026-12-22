@@ -6,12 +6,12 @@
 - the ESD part on the CC lines is rated 5 V
 - the thermal pads are wrong
 
-Everything here was checked line by line against the datasheet (TI SLVSGP9) for a 5–20 V, 3 A sink feeding a buck-boost charger.
+Everything here was checked line by line against the datasheet (TI SLVSGP9). Example values are for a 5–20 V, 3 A sink.
 
 ## The parts of the chain
 
 ```
-USB-C receptacle ─ TVS ─ fuse ─ [VBUS_IN] TPS25730D [PPHV] ─ charger (e.g. BQ25792)
+USB-C receptacle ─ TVS ─ fuse ─ [VBUS_IN] TPS25730D [PPHV] ─ load (e.g. a charger)
         CC1/CC2 ─ ESD ──────────────── CC1/CC2 (+330 pF each)
 ```
 
@@ -67,4 +67,4 @@ USB-C receptacle ─ TVS ─ fuse ─ [VBUS_IN] TPS25730D [PPHV] ─ charger (e.
 - TI TVS2200: <https://www.ti.com/product/TVS2200>
 - USB Power Delivery specification (cSnkBulkPd): <https://www.usb.org/document-library/usb-power-delivery>
 
-*From a datasheet review done in December 2026 for a battery-powered speaker.*
+*From a datasheet review done in December 2026.*

@@ -10,7 +10,7 @@ Rules are from the datasheet (TI SLUSCS4C, BQ40Z50-R2, page numbers given) unles
 
 ## Context
 
-The case is a 3S Li-ion pack in a portable audio product: a 2 mΩ sense resistor, back-to-back high-side N-FETs, a 4 A fuse, and a pack current around 3 A with peaks to 4 A. TI's layout example is 4-layer; this is how we mapped it to 2 layers.
+The gauge sits in a 3S Li-ion pack with a sense resistor on the low side and back-to-back high-side N-FETs. TI's layout example is 4-layer; this note maps it to 2 layers. Values such as 2 mΩ and 4 A below are examples for the arithmetic.
 
 ## 1. Two worlds: high-current path and low-level circuit
 
@@ -22,7 +22,7 @@ The case is a 3S Li-ion pack in a portable audio product: a 2 mΩ sense resistor
 
 ## 2. Kelvin sense on the shunt
 
-- **Shunt choice:** TI supports 1–3 mΩ with TCR ≤ 50 ppm (p33). With 2 mΩ, a 4 A overcurrent threshold is 8 mV across SRP–SRN.
+- **Shunt choice:** TI supports 1–3 mΩ with TCR ≤ 50 ppm (p33). Example: with 2 mΩ, a 4 A overcurrent threshold is 8 mV across SRP–SRN.
 - **Routing:** take SRP/SRN from the **inner edges** of the shunt pads, and run them as a **tight parallel pair** to the filter (Fig 11-3, p43; text p42).
 - **Filter:** 100 Ω in each line plus 0.1 µF across SRP–SRN (p33), right at the IC pins.
 - **Shield:** a ground guard around the filter adds immunity (p42, Fig 11-4).
@@ -45,13 +45,13 @@ The case is a 3S Li-ion pack in a portable audio product: a 2 mΩ sense resistor
 ## 5. Mapping TI's 4-layer example to 2 layers (ours)
 
 - **TI's version:** an inner layer carries a low-current ground plane **only under the low-level circuit**, never under the charge/discharge path (Figs 11-7 to 11-10, p44–45).
-- **Our version:**
+- **2-layer version:**
   - bottom layer under the IC and its filters = the quiet VSS island;
   - top layer = a VSS guard ring around the SRP/SRN filter;
   - no system GND and no PACK+ copper under that island on either layer.
 - **Pack path:** copper doubled on top and bottom, with via stitching at each layer change (*ours*: ≥ 6 × 0.3 mm vias per 5 A transition).
 - **Exposed pad** (1.4 × 1.4 mm): must be soldered (p52). Dissipation is tiny, so one tented via to the bottom VSS island is enough (*ours*).
-- **SMBus:** a spark gap is only needed where SMBus leaves through a connector (p43–44). On-board SMBus to the MCU just needs to stay away from the pack path. The ground offset between the MCU and VSS is I × R_SENSE, at most 8 mV here.
+- **SMBus:** a spark gap is only needed where SMBus leaves through a connector (p43–44). On-board SMBus to the MCU just needs to stay away from the pack path. The ground offset between the MCU and VSS is I × R_SENSE (example: 8 mV at 4 A and 2 mΩ).
 
 ## Checklist
 
@@ -68,4 +68,4 @@ The case is a 3S Li-ion pack in a portable audio product: a 2 mΩ sense resistor
 - TI BQ40Z50-R2 datasheet (SLUSCS4C), §11 Layout: <https://www.ti.com/product/BQ40Z50-R2>
 - TI BQ40Z50-R2 product folder (EVM user guide, technical reference): <https://www.ti.com/product/BQ40Z50-R2#tech-docs>
 
-*Written while reviewing the battery section of a 3S portable speaker, December 2026.*
+*Written while studying 3S gauge layouts, December 2026.*
