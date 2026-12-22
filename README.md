@@ -6,6 +6,7 @@ Each folder is one topic, written after we actually hit the problem on the bench
 | Topic | What you'll find |
 |---|---|
 | [esp32-s3-serial-port-gotchas](esp32-s3-serial-port-gotchas/) | Which USB port carries `Serial`, the silent-port-after-reset fix, DTR/RTS traps |
+| [esp32-s3-internal-sram-budget](esp32-s3-internal-sram-budget/) | Measured: a wake-word engine takes 109 KB of internal RAM, Wi-Fi 49 KB. How to measure it, what moves to PSRAM, and why a PSRAM stack must never write flash |
 | [esp32-production-security](esp32-production-security/) | The release checklist: backup, Secure Boot v2, flash encryption, debug lock, verification |
 | [ceramic-cap-dc-bias](ceramic-cap-dc-bias/) | Why a "10 µF" MLCC can be 1 µF at 20 V, and how to choose parts |
 | [usb-c-pd-sink-checklist](usb-c-pd-sink-checklist/) | Replacing a barrel jack with a TPS25730 USB-C PD sink: config, caps, protection, layout |
