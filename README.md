@@ -21,6 +21,8 @@ Each folder is one topic, written after we actually hit the problem on the bench
 | [bq40z50-3s-gauge-layout](bq40z50-3s-gauge-layout/) | Kelvin traces off the shunt, one-point VSS ground, and the copper-pour trap |
 | [eu-common-charger-usb-c](eu-common-charger-usb-c/) | Why a battery speaker needs USB-C + PD in the EU, what is optional, and the 2028 adapter cliff |
 | [li-ion-over-discharge-deep-sleep](li-ion-over-discharge-deep-sleep/) | How a "safe" deep-sleep cut-off over-discharged a cell, the strap-latch recovery, and the watchdog we wrongly parked |
+| [drc-clean-check-the-bodies](drc-clean-check-the-bodies/) | DRC clean, but small parts sat under the plastic of a pin header. Four checks for after a rework, with a tested script |
+| [gerber-checks-drc-misses](gerber-checks-drc-misses/) | Two measurements on the order files: slits inside one net that are too narrow to etch, and copper the fab pulls back round unplated holes. With a tested script |
 | [easyeda-pro-scripting](easyeda-pro-scripting/) | Running JS in EasyEDA Pro from the CLI: undo groups, pours, FreeRouting loop, and the footprint trap that breaks saving |
 | [b2b-header-180-rotation](b2b-header-180-rotation/) | The n ↔ 2N+1−n rule: a 2×N header pinout where a reversed plug can't short the supply |
 | [kipi-dc-drop-easyeda](kipi-dc-drop-easyeda/) | EasyEDA Pro → ODB++ → KiPI: DC drop, current density and copper heat, the Windows setup traps, and the pour neck DRC missed |
